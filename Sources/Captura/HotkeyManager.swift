@@ -49,7 +49,7 @@ final class HotkeyManager {
     }
 
     private func register(keyCode: UInt32, mods: UInt32, id: UInt32) {
-        let sig: OSType = 0x534B4746 // 'SKGF'
+        let sig: OSType = 0x43415054 // 'CAPT'
         let hkID = EventHotKeyID(signature: sig, id: id)
         var ref: EventHotKeyRef?
         RegisterEventHotKey(keyCode, mods, hkID, GetApplicationEventTarget(), 0, &ref)

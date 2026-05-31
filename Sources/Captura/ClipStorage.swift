@@ -6,7 +6,7 @@ enum ClipStorage {
 
     static var folder: URL {
         let url = FileManager.default.homeDirectoryForCurrentUser
-            .appendingPathComponent("SlackGifs", isDirectory: true)
+            .appendingPathComponent("Captura", isDirectory: true)
         try? FileManager.default.createDirectory(at: url, withIntermediateDirectories: true)
         return url
     }

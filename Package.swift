@@ -2,12 +2,12 @@
 import PackageDescription
 
 let package = Package(
-    name: "SlackGif",
+    name: "Captura",
     platforms: [.macOS(.v14)],
     targets: [
         .executableTarget(
-            name: "SlackGif",
-            path: "Sources/SlackGif"
+            name: "Captura",
+            path: "Sources/Captura"
         )
     ]
 )

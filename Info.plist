@@ -3,13 +3,13 @@
 <plist version="1.0">
 <dict>
     <key>CFBundleName</key>
-    <string>SlackGif</string>
+    <string>Captura</string>
     <key>CFBundleDisplayName</key>
-    <string>SlackGif</string>
+    <string>Captura</string>
     <key>CFBundleExecutable</key>
-    <string>SlackGif</string>
+    <string>Captura</string>
     <key>CFBundleIdentifier</key>
-    <string>com.kuba.slackgif</string>
+    <string>com.kuba.captura</string>
     <key>CFBundleVersion</key>
     <string>1</string>
     <key>CFBundleShortVersionString</key>
@@ -21,8 +21,8 @@
     <key>LSUIElement</key>
     <true/>
     <key>NSScreenCaptureUsageDescription</key>
-    <string>SlackGif records portions of your screen to make GIFs.</string>
+    <string>Captura records portions of your screen as videos, GIFs, and screenshots.</string>
     <key>NSAppleEventsUsageDescription</key>
-    <string>SlackGif sends keystrokes to Slack to upload the captured GIF.</string>
+    <string>Captura interacts with other apps to deliver recordings.</string>
 </dict>
 </plist>

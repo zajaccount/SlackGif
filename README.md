@@ -1,4 +1,4 @@
-# SlackGif
+# Captura
 
 Keyboard-driven screen capture for macOS. Recordings, GIFs, and screenshots land straight on the clipboard — no mouse, no save dialog, no upload step. Built for the case where you record something and immediately ⌘V it into Slack.
 
@@ -17,16 +17,16 @@ Six hotkeys, all under ⌃⌥⌘ + right-hand letter. Each recording hotkey togg
 
 GIFs get a floating preview window instead of the clipboard because Slack flattens pasted animated GIFs to a single frame. The preview is draggable, and a real drag-drop into Slack animates inline.
 
-All output goes to `~/SlackGifs/`. The folder is a rolling buffer of the last 5 captures; older files are pruned automatically. No archive.
+All output goes to `~/Captura/`. The folder is a rolling buffer of the last 5 captures; older files are pruned automatically. No archive.
 
 ## Build
 
 ```sh
 ./build.sh
-open SlackGif.app
+open Captura.app
 ```
 
-Requires macOS 14+, Xcode command-line tools, Swift 5.9+. Output is `SlackGif.app` in the project root.
+Requires macOS 14+, Xcode command-line tools, Swift 5.9+. Output is `Captura.app` in the project root.
 
 ## Permissions
 

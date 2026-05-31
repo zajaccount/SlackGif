@@ -27,7 +27,7 @@ final class Recorder: NSObject, SCStreamOutput, SCStreamDelegate {
     private var startTime: TimeInterval = 0
     private let ciContext = CIContext()
 
-    private let writeQueue = DispatchQueue(label: "com.kuba.slackgif.write")
+    private let writeQueue = DispatchQueue(label: "com.kuba.captura.write")
     private let maxOutputWidth = 1440
     private let gifMaxWidth: CGFloat = 900
     private let gifTargetFPS: Double = 20
@@ -42,7 +42,7 @@ final class Recorder: NSObject, SCStreamOutput, SCStreamDelegate {
     func start(mode: Mode, region: CGRect? = nil) async throws {
         let content = try await SCShareableContent.excludingDesktopWindows(false, onScreenWindowsOnly: true)
         guard let display = content.displays.first else {
-            throw NSError(domain: "SlackGif", code: 1,
+            throw NSError(domain: "Captura", code: 1,
                           userInfo: [NSLocalizedDescriptionKey: "No display found"])
         }
 
@@ -115,7 +115,7 @@ final class Recorder: NSObject, SCStreamOutput, SCStreamDelegate {
             self.videoInput = nil
             self.outputURL = nil
             if writer.status == .failed {
-                NSLog("SlackGif AVAssetWriter failed: \(writer.error?.localizedDescription ?? "unknown")")
+                NSLog("Captura AVAssetWriter failed: \(writer.error?.localizedDescription ?? "unknown")")
                 return nil
             }
             return url
@@ -150,7 +150,7 @@ final class Recorder: NSObject, SCStreamOutput, SCStreamDelegate {
             if !sessionStarted {
                 let pts = CMSampleBufferGetPresentationTimeStamp(sampleBuffer)
                 guard writer.startWriting() else {
-                    NSLog("SlackGif startWriting failed: \(writer.error?.localizedDescription ?? "unknown")")
+                    NSLog("Captura startWriting failed: \(writer.error?.localizedDescription ?? "unknown")")
                     return
                 }
                 writer.startSession(atSourceTime: pts)
@@ -170,7 +170,7 @@ final class Recorder: NSObject, SCStreamOutput, SCStreamDelegate {
     }
 
     func stream(_ stream: SCStream, didStopWithError error: Error) {
-        NSLog("SlackGif stream stopped: \(error)")
+        NSLog("Captura stream stopped: \(error)")
     }
 
     // MARK: - GIF encoding

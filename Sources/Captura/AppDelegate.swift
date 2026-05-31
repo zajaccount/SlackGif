@@ -141,7 +141,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
     private func buildStatusItem() {
         statusItem = NSStatusBar.system.statusItem(withLength: NSStatusItem.variableLength)
         if let btn = statusItem.button {
-            btn.image = NSImage(systemSymbolName: "record.circle", accessibilityDescription: "SlackGif")
+            btn.image = NSImage(systemSymbolName: "record.circle", accessibilityDescription: "Captura")
         }
 
         let menu = NSMenu()
@@ -167,7 +167,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
         menu.addItem(NSMenuItem(title: "Open Folder",
                                 action: #selector(menuOpenFolder), keyEquivalent: ""))
         menu.addItem(.separator())
-        menu.addItem(NSMenuItem(title: "Quit SlackGif",
+        menu.addItem(NSMenuItem(title: "Quit Captura",
                                 action: #selector(menuQuit), keyEquivalent: "q"))
 
         for item in menu.items where item.action != nil {
@@ -181,7 +181,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
             self.statusLabel.title = label ?? "Idle"
             if let btn = self.statusItem.button {
                 btn.image = NSImage(systemSymbolName: label != nil ? "record.circle.fill" : "record.circle",
-                                    accessibilityDescription: "SlackGif")
+                                    accessibilityDescription: "Captura")
             }
         }
     }

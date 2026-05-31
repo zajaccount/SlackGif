@@ -3,7 +3,7 @@ set -euo pipefail
 cd "$(dirname "$0")"
 
 CONFIG=${1:-release}
-APP_NAME="SlackGif"
+APP_NAME="Captura"
 APP_DIR="$APP_NAME.app"
 BIN_DIR="$APP_DIR/Contents/MacOS"
 RES_DIR="$APP_DIR/Contents/Resources"
