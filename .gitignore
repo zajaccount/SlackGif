@@ -1,0 +1,8 @@
+.build/
+.swiftpm/
+SlackGif.app/
+Package.resolved
+.DS_Store
+*.xcodeproj/
+*.xcworkspace/
+xcuserdata/
